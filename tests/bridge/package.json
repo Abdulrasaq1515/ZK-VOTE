@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "devDependencies": {
-    "ethers": "^5.8.0",
-    "@stellar/stellar-sdk": "^15.1.0",
+    "ethers": "^6.17.0",
+    "@stellar/stellar-sdk": "^17.4.0",
     "jest": "^29.7.0"
   }
 }
